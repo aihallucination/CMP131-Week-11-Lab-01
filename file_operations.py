@@ -1,3 +1,10 @@
+#Student name - Nicole Ajjan
+#Course number - CMP 131
+#Week number - Week 11
+#Lab number - 01
+#Assignment - Files Operations
+#Date - 12/3/2026
+
 def main():
     print("File")
     
