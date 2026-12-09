@@ -11,7 +11,7 @@
 
 Did you use an AI tool for this lab?
 
-- [ ] Yes
+- [x] Yes
 - [ ] No
 
 If yes, complete the sections below. If no, write “No AI tool was used” under Summary.
@@ -20,7 +20,7 @@ If yes, complete the sections below. If no, write “No AI tool was used” unde
 
 Examples: GitHub Copilot, ChatGPT, Microsoft Copilot, or another tool.
 
-Tool:
+Tool: I used Gemini to check my work.
 
 ## Assistance Requested
 
